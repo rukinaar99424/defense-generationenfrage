@@ -4,7 +4,7 @@ Eine interaktive Storytelling-Website über die Einstellung der Generation Z zur
 
 > Wie steht die Jugend zur Wehrpflicht? Eine Untersuchung über staatliche Fürsorge, Bürgerpflichten und den Gesellschaftsvertrag.
 
-Die Website verbindet die Ergebnisse einer eigenen Online-Befragung mit interaktiven Visualisierungen und macht sie so verständlich, interaktiv und visuell ansprechend zugänglich.
+Die Website verbindet die Ergebnisse einer eigenen Online-Befragung mit interaktiven Visualisierungen.
 
 ---
 
@@ -108,7 +108,7 @@ Das Design orientiert sich an minimalistischen Websites mit Fokus auf:
 - Nadja Saleh
 - Renata Figueroa
 
-Projekt im Rahmen des Studiengangs Data Science und Visualisierung, entwickelt im Rahmen des Gruppenprojekts **Projekt_Generation**.
+Projekt im Rahmen des Studiengangs Social Data Science and Communication, entwickelt im Rahmen des Gruppenprojekts **Defense als Generationenfrage**.
 
 ---
 
